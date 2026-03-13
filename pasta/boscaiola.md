@@ -1,15 +1,26 @@
-# Pasta boscaiola recipe
+Pasta alla Boscaiola
+A rich woodland-style pasta with mushrooms, sausage, and a creamy sauce
 
+## Ingredients (2 servings)
+200 g pasta (penne, rigatoni, or tagliatelle)
 
-## Ingredients
+150 g Italian sausage, crumbled
 
-- rigatoni
-- pancetta
-- peas
-- mushrooms
-- onions
+200 g mushrooms (porcini preferred, or mixed mushrooms), sliced
 
+1 small onion, finely chopped
 
+1 clove garlic, crushed
+
+100 ml cooking cream (or a splash of tomato passata for the tomato version)
+
+½ glass dry white wine
+
+Extra‑virgin olive oil
+
+Fresh parsley, chopped
+
+Salt and black pepper
 ## Instructions
 
 1. Sauté the sausage
